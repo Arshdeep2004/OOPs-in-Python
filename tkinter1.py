@@ -27,7 +27,7 @@
 
 
 
-# CALCULATOR BY TKINTER
+# CALCULATOR BY TKINTER=================================================================================
 # import tkinter as tk 
 # root=tk.Tk()
 # root.title("Calculator")
@@ -73,3 +73,48 @@
 # result.pack()
 
 # root.mainloop()
+
+#==============================================================================================
+# import tkinter as tk
+# from tkinter import messagebox
+# root=tk.Tk()
+# root.title("My First tkinter Window")
+# root.geometry("500x400")
+# def show():
+#     # messagebox.showinfo("Message","welcome!")
+#     # messagebox.showerror("Error","something went wrong!")
+#     messagebox.showwarning("Warning","Be Careful!")
+
+# btn= tk.Button(root, text="show" , command=show)   
+# btn.pack()
+# root.mainloop() 
+
+#==============================================================================================
+# import tkinter as tk
+# root=tk.Tk()
+# root.title("My First tkinter Window")
+# root.geometry("500x400")
+# label=tk.Label(root,text="My First Label", font=("Arial",20),fg="red" , bg="yellow")
+# label.pack()
+# root.mainloop() 
+
+#====================================================================================
+# import tkinter as tk
+# root=tk.Tk()
+# root.title("My First tkinter Window")
+# root.geometry("500x400")
+# tk.Label(root,text="First Name").grid(row=0, column=0, padx=10, pady=10)
+# tk.Entry(root,width=30).grid(row=0, column=1, padx=10, pady=10)
+# tk.Label(root,text="Last Name").grid(row=1, column=0, padx=10, pady=10)
+# tk.Entry(root,width=30).grid(row=1, column=1, padx=10, pady=10)
+
+# text_box= tk.Text(root, width=30 ,height=3)
+# text_box.grid(row=2, column=1)
+# def display():
+#     print("Hello")
+# button=tk.Button(root,text="Click me",command=display) 
+# button.place(x=400, y=500)
+
+
+
+# root.mainloop() 
